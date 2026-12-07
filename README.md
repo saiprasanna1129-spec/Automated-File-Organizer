@@ -67,6 +67,6 @@ test_files/
 
 - **Organization:** Codtech IT Solutions Pvt. Ltd.
 - **Internship Domain:** Python Programming
-- **Internship ID:** CIS590
+- **Internship ID:** CIS587
 - **Project Name:** Automated File Organizer
 - **Project Type:** Internship Project
